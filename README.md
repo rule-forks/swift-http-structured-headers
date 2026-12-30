@@ -1,8 +1,8 @@
 # swift-http-structured-headers
 
-Building this package gives a work under the AGPL 3.0 (`LICENSE`) or under rule.codes' commercial licence, sold at https://rule.codes.
+A fork of [apple/swift-http-structured-headers](https://github.com/apple/swift-http-structured-headers) 1.7.1: its API over rule.codes' packages. Not affiliated with apple.
 
-A fork of `apple/swift-http-structured-headers`. Not affiliated with `apple`.
+The original is the work of apple, under the Apache 2.0 licence, and is available at the link above. Its code in this fork keeps that licence and its notice (`LICENSE-APACHE`). rule.codes' own code is under the AGPL 3.0 only, so the package as a whole is under the AGPL 3.0 (`LICENSE`), or under the [commercial licence](https://rule.codes/licence), which is not on sale yet.
 
 The API of Apple's [swift-http-structured-headers](https://github.com/apple/swift-http-structured-headers) 1.7.1, over rule.codes' [ietf-rfc-9651](https://github.com/rule-codes/ietf-rfc-9651).
 
@@ -58,6 +58,11 @@ No rule.codes package depends on this one.
 
 - input `a parser read again after it refused`: a second call on a `StructuredFieldValueParser` that has thrown starts at another byte here, so it can give another value or error. Apple's parser moves on byte by byte as it reads; ietf-rfc-9651 moves only past a value it has read whole. The first call, and each call after a successful one, give the same.
 
+## Notice
+
+The names, tests, documentation catalogues, `sh-parser` and the code marked above as Apple's are Apple's and the SwiftNIO project authors', under the Apache 2.0 licence in `LICENSE-APACHE`, with their contributors in `CONTRIBUTORS.txt`. Each file that comes from the upstream keeps its header, and a changed one says so.
+
 ## License
 
-This package's own code is under AGPL 3.0 only, in `LICENSE`. rule.codes sells a commercial licence for it at https://rule.codes. The names, tests, documentation catalogues, `sh-parser` and the code marked above as Apple's are Apple's and the SwiftNIO project authors', under the Apache 2.0 licence in `LICENSE-APACHE`, with their contributors in `CONTRIBUTORS.txt`. Each file that comes from the upstream keeps its header, and a changed one says so.
+- rule.codes' own code: the AGPL 3.0 only (`LICENSE`), or the [commercial licence](https://rule.codes/licence), which is not on sale yet.
+- The original's code: the Apache 2.0 licence (`LICENSE-APACHE`).
